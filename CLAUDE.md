@@ -20,8 +20,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Always use `./mvnw` (or `./mvnw.cmd` on Windows) instead of `mvn` to ensure consistent Maven version.
 
 ### Java Version Requirements
-- Primary development: Java 21
-- CI/CD tests against: Java 21 and 25
+- Primary development: Java 25
+- CI/CD tests against: Java 25 and 27
 - Minimum release target: Configurable via `-Dmaven.compiler-plugin.release=<version>` (the property the parent POM actually reads)
 
 ### Quality and Deployment
