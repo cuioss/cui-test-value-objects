@@ -22,7 +22,6 @@ github-automation:
 
 consumers:
   - cuioss-parent-pom:version.cui.test.value.objects
-  - nifi-extensions:version.cui.test.value.objects
 
 dependency-propagation:
   group-id: de.cuioss.test
